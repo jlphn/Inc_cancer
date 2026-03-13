@@ -36,12 +36,12 @@ plt.show()
 
 fig, axes = plt.subplots(1, 2, figsize=(14, 6))
 
-top_cancers_hommes.plot(kind='bar', ax=axes[0], color='skyblue')
+top_cancers_hommes.plot(kind='bar', ax=axes[0])
 axes[0].set_title('Top 5 cancers - Hommes')
 axes[0].set_ylabel('Nombre de cas')
 axes[0].tick_params(axis='x', rotation=45)
 
-top_cancers_femmes.plot(kind='bar', ax=axes[1], color='pink')
+top_cancers_femmes.plot(kind='bar', ax=axes[1])
 axes[1].set_title('Top 5 cancers - Femmes')
 axes[1].set_ylabel('Nombre de cas')
 axes[1].tick_params(axis='x', rotation=45)
